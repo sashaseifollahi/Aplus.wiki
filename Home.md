@@ -1,18 +1,19 @@
 Group Members:
 
 Milena Costa
-milenamayumicosta@gmail.com
+r1v9a@ugrad.cs.ubc.ca
 
 Tien-Jui Chuang
-luke8005@gmail.com
+p1g7@ugrad.cs.ubc.ca
 
 John He
-john9000100@gmail.com
+k1d9@ugrad.cs.ubc.ca
 
 Flora Long Tong Fong
-floralt.fong@gmail.com
+m0h7@ugrad.cs.ubc.ca
 
 Henry Loo
-henry_loo@live.ca
+m6r8@ugrad.cs.ubc.ca
 
 New Member!
+@ugrad.cs.ubc.ca
