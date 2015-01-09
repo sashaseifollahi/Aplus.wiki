@@ -15,5 +15,5 @@ m0h7@ugrad.cs.ubc.ca
 Henry Loo
 m6r8@ugrad.cs.ubc.ca
 
-New Member!
-@ugrad.cs.ubc.ca
+Sasha Seifollahi
+f4c8@ugrad.cs.ubc.ca
