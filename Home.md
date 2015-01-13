@@ -1,3 +1,10 @@
+Welcome to our CPSC 319 Project site!
+
+## Menu
+**[About](About) | [Minutes](Minutes)**
+***
+
+
 Group Members:
 
 Milena Costa
