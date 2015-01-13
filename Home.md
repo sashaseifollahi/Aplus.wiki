@@ -7,13 +7,13 @@ Welcome to our CPSC 319 Project site!
 
 ## Project Team
 
-Milena Costa
+Milena Costa (Project Manager)
 r1v9a@ugrad.cs.ubc.ca
 
 Tien-Jui Chuang
 p1g7@ugrad.cs.ubc.ca
 
-John He
+John He (Communications Manager)
 k1d9@ugrad.cs.ubc.ca
 
 Flora Long Tong Fong
