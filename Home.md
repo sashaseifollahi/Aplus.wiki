@@ -5,7 +5,7 @@ Welcome to our CPSC 319 Project site!
 ***
 
 
-## Group Members
+## Project Team
 
 Milena Costa
 r1v9a@ugrad.cs.ubc.ca
