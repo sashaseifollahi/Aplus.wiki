@@ -11,21 +11,26 @@ Milena Costa
 * Project Manager
 * r1v9a@ugrad.cs.ubc.ca
 
+
 Tien-Jui Chuang
 * Risks Manager
 * p1g7@ugrad.cs.ubc.ca
+
 
 John He
 * Communication Manager
 * k1d9@ugrad.cs.ubc.ca
 
+
 Flora Long Tong Fong
 * Research and Training Manager
 * m0h7@ugrad.cs.ubc.ca
 
+
 Henry Loo
 * Minutes Manager/Web Master
 * m6r8@ugrad.cs.ubc.ca
+
 
 Sasha Seifollahi
 * Configuration/Progress/Software Version Control Manager
