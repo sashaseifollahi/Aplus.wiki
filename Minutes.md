@@ -3,3 +3,5 @@
 [January 15, 2015 - Team Meeting](1-15-2015)
 
 [January 19, 2015 - Customer Meeting](1-19-2015)
+
+[January 20, 2015 - Team Meeting](1-20-2015)
