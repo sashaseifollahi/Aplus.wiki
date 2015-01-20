@@ -11,7 +11,7 @@ Milena Costa
 * Project Manager
 * r1v9a@ugrad.cs.ubc.ca
 
-Tien-Jui Chuang
+Tien-Jui (Luke) Chuang
 * Risks Manager
 * p1g7@ugrad.cs.ubc.ca
 
