@@ -1,5 +1,5 @@
-[January 13, 2015](1-13-2015)
+[January 13, 2015 - Team Meeting](1-13-2015)
 
-[January 15, 2015](1-15-2015)
+[January 15, 2015 - Team Meeting](1-15-2015)
 
-[January 19, 2015](1-19-2015)
+[January 19, 2015 - Customer Meeting](1-19-2015)
