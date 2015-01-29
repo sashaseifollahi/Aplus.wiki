@@ -13,3 +13,5 @@
 [January 27, 2015 - Team Meeting](1-27-2015)
 
 [January 27, 2015 - TA Meeting](1-27-2015-2)
+
+[January 29, 2015 - Team Meeting](1-29-2015)
