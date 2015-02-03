@@ -19,3 +19,5 @@
 [February 1, 2015 - Customer Meeting](2-1-2015)
 
 [February 3, 2015 - Team Meeting](2-3-2015)
+
+[February 3, 2015 - TA Meeting](2-3-2015-2)
