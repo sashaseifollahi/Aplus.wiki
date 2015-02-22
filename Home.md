@@ -17,7 +17,7 @@ Tien-Jui (Luke) Chuang
 * p1g7@ugrad.cs.ubc.ca
 
 John He
-* Communication Manager
+* Communications Manager
 * Phase Leader: Program Design
 * k1d9@ugrad.cs.ubc.ca
 
