@@ -31,3 +31,7 @@
 [February 12, 2015 - Team Meeting](2-12-2015)
 
 [February 15, 2015 - Team Meeting](2-15-2015)
+
+[February 24, 2015 - Team Meeting](2-24-2015)
+
+[February 24, 2015 - TA Meeting](2-24-2015-2)
