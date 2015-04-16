@@ -69,3 +69,7 @@
 [April 9, 2015 - Team Meeting](4-9-2015)
 
 [April 14, 2015 - Team Meeting](4-14-2015)
+
+[April 16, 2015 - Team Meeting](4-16-2015)
+
+[April 16, 2015 - TA Meeting](4-16-2015-2)
