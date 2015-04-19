@@ -73,3 +73,5 @@
 [April 16, 2015 - Team Meeting](4-16-2015)
 
 [April 16, 2015 - TA Meeting](4-16-2015-2)
+
+[April 19, 2015 - Customer Meeting](4-19-2015)
